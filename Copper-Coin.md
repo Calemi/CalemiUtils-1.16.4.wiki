@@ -4,7 +4,7 @@
 **Shapeless Recipe**  
 [[R = Raritanium|Raritanium]]  
 |[] [] []|  
-|[] [[R|Raritanium]] []|
+|[] [[R|Raritanium]] []|  
 |[] [] []|
 ## Usages in Recipe(s)
 **Shaped Recipe**  
