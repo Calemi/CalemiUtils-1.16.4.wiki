@@ -6,3 +6,4 @@ ___
 ___
 # Items
 * [[Raritanium]]
+* [[Copper Coin]]
